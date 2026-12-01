@@ -1,86 +1,148 @@
-# 🏢 Nova Gem – Property & Real Estate Website
 
-**Website:** https://www.novagem.org  
-**Technology:** WordPress (Custom Development)
+<div align="left">
 
----
+  <h1>Nova Gem – Real Estate web site</h1>
 
-## 📌 Project Overview
+  <p>
+    <a href="https://www.novagem.org" target="_blank">🌐 Visit Website</a>
+  </p>
 
-**Nova Gem** is a custom-built WordPress website developed for a **property and real estate brand** focused on presenting residential and commercial properties in a clear, professional, and trustworthy manner.
+  <p><strong>Technology:</strong> WordPress (custom)</p>
 
-The website was designed to showcase properties, highlight key features, and support lead generation while maintaining a modern, clean, and performance-driven user experience.
+</div>
 
----
+<hr>
 
-## 🎯 Project Goals
+<h2>Project Brief</h2>
 
-- Present property listings in a structured and professional layout  
-- Build trust through clean design and clear information hierarchy  
-- Improve lead generation for property enquiries  
-- Deliver a scalable WordPress solution for future property growth  
+<p>
+  Nova Gem is a bespoke WordPress based real estate web site providing an informative and professional view of both residential and commercial property.
+</p>
 
----
+<p>
+  Its aim was to provide a contemporary, efficient and well organised real estate web solution which enables property information to be effectively communicated and also facilitates lead production.
+</p>
 
-## 🚀 Key Features & Custom Development
+<hr>
 
-### 🏘️ Property Listing & Presentation
-- Structured layouts for property details  
-- Clear display of images, specifications, and highlights  
-- Easy navigation between property sections  
+<h2>Objectives</h2>
 
-### 📩 Lead Generation & Enquiry Flow
-- Optimised enquiry and contact forms  
-- Clear call-to-action placement for property enquiries  
-- Conversion-focused page structure  
+<ul>
+  <li>Provide a well organised and professional method of displaying property information.</li>
+  <li>Establish trust via a well designed and well organised web site.</li>
+  <li>Facilitate good lead production.</li>
+  <li>Allow for future property business expansion using a flexible WordPress solution.</li>
+</ul>
 
-### 🎨 Custom WordPress UI
-- Fully custom WordPress theme  
-- Clean, modern real-estate-focused design  
-- Consistent typography and spacing for readability  
+<hr>
 
-### 📱 Responsive & Performance-Optimised
-- Fully responsive across desktop, tablet, and mobile  
-- Optimised images and assets for fast loading  
-- Smooth navigation and interaction flow  
+<h2>Feature and Bespoke Development</h2>
 
----
+<h3>Properties</h3>
 
-## 🏢 Business & Brand Context
+<ul>
+  <li>Good organisation and structure for property information</li>
+  <li>Well presented visual and property information</li>
+  <li>Simple property web site navigation.</li>
+</ul>
 
-Nova Gem operates in the **property and real estate sector**, focusing on transparency, clarity, and professional presentation.
+<h3>Lead Production</h3>
 
-The platform supports:
-- Residential and commercial property showcases  
-- Property enquiries and client communication  
-- Brand credibility and trust building  
+<ul>
+  <li>Efficient property and contact enquiry and lead production forms.</li>
+  <li>Prominent display of areas on the site where property leads can be produced.</li>
+  <li>Well designed web pages which encourage good conversion rates.</li>
+</ul>
 
-The website was developed to reflect **reliability, professionalism, and clarity**, which are essential values in the real estate industry.
+<h3>WordPress Bespoke Design</h3>
 
----
+<ul>
+  <li>Bespoke WordPress based site design.</li>
+  <li>Contemporary real estate themed design.</li>
+  <li>Uniform font and inter-space design for good legibility.</li>
+</ul>
 
-## 🧰 Technical Stack
+<h3>Responsive and Efficient</h3>
 
-- **CMS:** WordPress  
-- **Theme:** Custom WordPress theme  
-- **Frontend:** HTML, CSS, JavaScript  
-- **Forms:** Property enquiry & contact forms  
-- **Performance:** Optimised for speed and mobile usability  
+<ul>
+  <li>Responsive to desktop, tablet and mobile devices.</li>
+  <li>Images and other content efficiently optimised for quick loading.</li>
+  <li>Good navigation and interaction.</li>
+</ul>
 
----
+<hr>
 
-## 🎯 Outcome
+<h2>Business and Brand Background</h2>
 
-The final website delivers:
+<p>
+  Nova Gem is a real estate business which places emphasis on being open, well organised and professional.
+</p>
 
-- Clear and professional property presentation  
-- Improved user engagement and enquiry flow  
-- Strong brand credibility and trust  
-- Easy content management for property updates  
-- A scalable foundation for future expansion  
+<p>It allows for:</p>
 
----
+<ul>
+  <li>Display of residential and commercial property.</li>
+  <li>Property lead production and customer interaction.</li>
+  <li>Establishment of brand trust and reputation.</li>
+</ul>
 
-👤 **Author**  
-Developed by **Mandeep Kumar**  
-For portfolio and demonstration purposes.
+<p>
+  Within real estate, it was important that the web site convey these attributes.
+</p>
+
+<hr>
+
+<h2>Technical</h2>
+
+<table>
+  <tr>
+    <td><strong>CMS</strong></td>
+    <td>WordPress</td>
+  </tr>
+  <tr>
+    <td><strong>WordPress theme</strong></td>
+    <td>bespoke</td>
+  </tr>
+  <tr>
+    <td><strong>Front-end</strong></td>
+    <td>HTML, CSS and JavaScript</td>
+  </tr>
+  <tr>
+    <td><strong>Forms</strong></td>
+    <td>property and contact</td>
+  </tr>
+  <tr>
+    <td><strong>Efficiency</strong></td>
+    <td>good efficiency and mobile device friendliness.</td>
+  </tr>
+</table>
+
+<hr>
+
+<h2>Achievement</h2>
+
+<p>The resulting web site provides:</p>
+
+<ul>
+  <li>Good, professional property information.</li>
+  <li>Increased user interaction and lead production.</li>
+  <li>Good brand trust and reputation.</li>
+  <li>Good editorial updating functionality.</li>
+  <li>A flexible basis for further business expansion.</li>
+</ul>
+
+<hr>
+
+<h2>Author</h2>
+
+<p><strong>Mandeep Kumar</strong></p>
+
+<p>For the purpose of a portfolio and example only.</p>
+
+<hr>
+
+<div align="left">
+  <a href="https://www.novagem.org" target="_blank">
+    <strong>Nova Gem – Visit Website ↗</strong>
+  </a>
+</div>
